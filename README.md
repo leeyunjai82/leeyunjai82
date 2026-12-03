@@ -1,4 +1,4 @@
-<h2 align="center">이윤재 · Yunjai Lee</h2>
+<h2 align="center">Yunjai Lee</h2>
 
 <p align="center">
   <b>Embedded · On-device AI · Robotics</b><br>
